@@ -1,0 +1,57 @@
+body {
+    color: rgb(0, 255, 179);
+    background: linear-gradient(45deg, rgb(5, 5, 153), rgb(17, 17, 82));
+    font-family: sans-serif;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+
+input {
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+
+/* 1. Estilos Básicos do Botão */
+button {
+    background-color: #0279f7;
+    color: white;
+    border: none;
+    border-radius: 5px; 
+    padding: 10px 20px;
+    cursor: pointer; /* Transforma o cursor em uma mãozinha */
+    transition: background-color 0.3s, transform 0.1s, box-shadow 0.1s;
+}
+
+img {
+    /* Define a largura. Exemplo: 300 pixels */
+    width: 300px;
+}
+body {
+    
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJtfvLk5xuoUpokSlTc3tffB0TwWaaPlQ39w&s');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+
+button:hover {
+    background-color: #084688; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+button:active {
+    background-color: #033162;
+    transform: translateY(2px); 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); 
+}
+ .message {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 14px;
+      color: green;
+      display: none;
+    }
